@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/qihuang/knowledge-base.schema.json",
+  "title": "Qihuang local knowledge base",
+  "type": "object",
+  "required": ["schemaVersion", "books", "stats", "learningUnits", "questions", "chunks"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "minimum": 1 },
+    "generatedAt": { "type": ["string", "null"] },
+    "disclaimer": { "type": "string" },
+    "books": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "edition", "sectionCount", "chunkCount", "usage"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "edition": { "type": "string" },
+          "sourceFile": { "type": ["string", "null"] },
+          "sectionCount": { "type": "integer", "minimum": 0 },
+          "chunkCount": { "type": "integer", "minimum": 0 },
+          "usage": { "type": "string" }
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "required": ["books", "sections", "chunks", "learningUnits", "questions"],
+      "properties": {
+        "books": { "type": "integer", "minimum": 0 },
+        "sections": { "type": "integer", "minimum": 0 },
+        "chunks": { "type": "integer", "minimum": 0 },
+        "learningUnits": { "type": "integer", "minimum": 0 },
+        "questions": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "learningUnits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "formula", "bookId", "family", "pattern", "evidence", "principle", "comparison", "teachingFocus", "reviewStatus"],
+        "properties": {
+          "id": { "type": "string" },
+          "formula": { "type": "string" },
+          "bookId": { "type": "string" },
+          "family": { "type": "string" },
+          "pattern": { "type": "string" },
+          "evidence": { "type": "array", "items": { "type": "string" } },
+          "principle": { "type": "string" },
+          "comparison": { "type": "array", "items": { "type": "string" } },
+          "teachingFocus": { "type": "string" },
+          "citation": { "type": ["object", "null"] },
+          "reviewStatus": { "type": "string" },
+          "evidenceLevel": { "type": "string" }
+        }
+      }
+    },
+    "questions": { "type": "array" },
+    "chunks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "bookId", "book", "section", "text", "keywords"],
+        "properties": {
+          "id": { "type": "string" },
+          "bookId": { "type": "string" },
+          "book": { "type": "string" },
+          "section": { "type": "string" },
+          "text": { "type": "string" },
+          "keywords": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

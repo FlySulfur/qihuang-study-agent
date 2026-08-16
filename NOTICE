@@ -1,0 +1,14 @@
+Qihuang Study Agent
+Copyright 2026 Qihuang Study Agent contributors
+
+The software code is licensed under the Apache License, Version 2.0.
+
+No classical text, modern annotated edition, textbook, test case dataset,
+generated knowledge index, API credential, or hosted-service configuration is
+distributed with this repository. User-supplied data retains its original
+copyright and license status. See DATA_LICENSE.md.
+
+Traditional medicine terminology and historical formula names appearing in
+the software interface are included for educational description only. Their
+inclusion does not imply modern clinical efficacy, safety, regulatory approval,
+or medical advice.

@@ -1,0 +1,36 @@
+# Dependencies
+/node_modules/
+/.pnp/
+.pnp.*
+
+# Next.js build output
+/.next/
+/out/
+next-env.d.ts
+
+# Tests and logs
+/coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# Local environment and credentials
+.env*
+!.env.example
+*.pem
+*.key
+
+# Local source texts and generated knowledge indexes
+/data/*.txt
+/data/private/
+/data/generated/
+
+# Local screenshots, reports and presentation artifacts
+/pictures/
+/docs/
+/.pptx-showcase/
+
+# Optional hosting-provider state
+/.vercel/
